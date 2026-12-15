@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rishav96794.github.io/sitemap.xml
